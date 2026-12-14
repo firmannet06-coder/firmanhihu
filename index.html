@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b09">
+  <meta name="description" content="FIRMANHIHU — personal digital identity, projects, skills, and creative journey.">
+  <meta property="og:title" content="FIRMANHIHU — Digital Identity">
+  <meta property="og:description" content="Explore my digital space, projects, skills, and journey.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://firmanhihu.my.id/">
+  <title>FIRMANHIHU — Your Digital Identity</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Firmanhihu home"><span class="brand-mark">F<span>.</span></span><span>FIRMANHIHU<span class="brand-sub">DIGITAL IDENTITY</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" data-nav="home">Home</a><a href="#about" data-nav="about">About</a><a href="#skills" data-nav="skills">Skills</a><a href="#projects" data-nav="projects">Projects</a><a href="#journey" data-nav="journey">Journey</a><a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="languageToggle" aria-label="Change language">ID / EN</button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">◐</button>
+      <button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span><span data-i18n="heroStatus">SYSTEM ONLINE · WELCOME TO MY SPACE</span></div>
+        <p class="hero-kicker" data-i18n="heroHello">HELLO, WORLD. I'M</p>
+        <h1 id="heroName">FIRMAN<span class="accent">HIHU</span><span class="cursor">_</span></h1>
+        <div class="role-line"><span class="bracket">[</span><span id="typedRole">Creative Mind</span><span class="type-caret"></span><span class="bracket">]</span></div>
+        <p class="hero-description" id="heroDescription">Welcome to my digital space. A place to explore my interests, projects, creativity, and ongoing journey.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#projects"><span data-i18n="explore">Explore Projects</span><span>↗</span></a><a class="btn btn-ghost" href="#contact" data-i18n="contactMe">Contact Me</a></div>
+        <div class="hero-meta"><span><i class="tiny-square"></i> <span data-i18n="locationLabel">BASED IN</span> <b id="profileLocation">INDONESIA</b></span><span><i class="tiny-square"></i> <span data-i18n="modeLabel">MODE</span> <b>BUILDING</b></span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-frame">
+          <div class="frame-top"><span>FIG. 001 / IDENTITY</span><span class="live-label">● LIVE</span></div>
+          <div class="profile-placeholder" id="profileVisual"><span class="profile-glyph">F<span>.</span></span><span class="profile-caption">DIGITAL<br>IDENTITY</span></div>
+          <div class="frame-bottom"><span>USER: FIRMAN</span><span>EST. 2026</span></div>
+        </div>
+        <div class="floating-tag tag-one">CREATIVE // 001</div><div class="floating-tag tag-two">STATUS: ONLINE</div>
+      </div>
+      <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading reveal"><div><p class="section-index">01 / PROFILE</p><h2 data-i18n="aboutTitle">About <span class="accent">Me.</span></h2></div><p class="section-note" data-i18n="aboutNote">A little introduction behind the screen.</p></div>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal"><div class="card-label">WHO_AM_I.exe</div><h3 id="aboutHeadline">Curious by nature.<br><span class="accent">Creative by choice.</span></h3><p id="aboutText">I'm Firman. I enjoy exploring technology, digital creativity, and learning new things. This website is my personal space to document ideas, experiments, and projects along the way.</p><div class="about-signature">— FIRMANHIHU</div></div>
+        <div class="info-stack reveal"><div class="info-card"><span class="info-icon">⌘</span><div><small>NAME</small><strong id="infoName">Firman</strong></div></div><div class="info-card"><span class="info-icon">⌖</span><div><small>LOCATION</small><strong id="infoLocation">Indonesia</strong></div></div><div class="info-card"><span class="info-icon">◷</span><div><small>INTEREST</small><strong id="infoInterest">Technology & Creativity</strong></div></div><div class="info-card"><span class="info-icon">↗</span><div><small>FOCUS</small><strong id="infoFocus">Always Learning</strong></div></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-heading reveal"><div><p class="section-index">02 / CAPABILITIES</p><h2 data-i18n="skillsTitle">My <span class="accent">Skills.</span></h2></div><p class="section-note" data-i18n="skillsNote">Tools and topics I'm exploring.</p></div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading reveal"><div><p class="section-index">03 / SELECTED WORK</p><h2 data-i18n="projectsTitle">Featured <span class="accent">Projects.</span></h2></div><p class="section-note" data-i18n="projectsNote">A collection of experiments and creations.</p></div>
+      <div class="filter-row" id="projectFilters"><button class="filter active" data-filter="all">ALL</button><button class="filter" data-filter="web">WEB</button><button class="filter" data-filter="design">DESIGN</button><button class="filter" data-filter="other">OTHER</button></div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="section-wrap section-block" id="journey">
+      <div class="section-heading reveal"><div><p class="section-index">04 / TIMELINE</p><h2>My <span class="accent">Journey.</span></h2></div><p class="section-note">Progress is a process, not a finish line.</p></div>
+      <div class="timeline" id="timelineList"></div>
+    </section>
+
+    <section class="section-wrap section-block terminal-section" id="terminal">
+      <div class="section-heading reveal"><div><p class="section-index">05 / INTERACTIVE</p><h2>Access <span class="accent">Terminal.</span></h2></div><p class="section-note">A little command-line experience.</p></div>
+      <div class="terminal-window reveal"><div class="terminal-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>firmanhihu@web: ~</span><button id="clearTerminal" class="terminal-clear">CLEAR</button></div><div class="terminal-output" id="terminalOutput"><p class="terminal-muted">FIRMANHIHU TERMINAL [Version 1.0]</p><p>Type <span class="terminal-green">help</span> to see available commands.</p></div><form id="terminalForm" class="terminal-form"><label for="terminalInput">visitor@firmanhihu:~$</label><input id="terminalInput" autocomplete="off" spellcheck="false" placeholder="type a command..." aria-label="Terminal command"><button type="submit">RUN ↵</button></form></div>
+    </section>
+
+    <section class="section-wrap section-block contact-section" id="contact">
+      <div class="contact-panel reveal"><p class="section-index">06 / GET IN TOUCH</p><h2 data-i18n="contactTitle">Let's build<br><span class="accent">something meaningful.</span></h2><p data-i18n="contactText">Have an idea, a project, or just want to say hello? Find me through these channels.</p><div class="social-links" id="socialLinks"></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">F<span>.</span></span><span>FIRMANHIHU<span class="brand-sub">YOUR DIGITAL IDENTITY</span></span></a><span>© <span id="yearNow"></span> FIRMANHIHU. ALL RIGHTS RESERVED.</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+
+  <button class="admin-launch" id="adminLaunch" title="Open local admin">⌘</button>
+  <div class="admin-overlay" id="adminOverlay" aria-hidden="true">
+    <div class="admin-panel">
+      <div class="admin-header"><div><p class="section-index">LOCAL CONTROL PANEL</p><h2>Admin <span class="accent">Access.</span></h2></div><button class="close-admin" id="closeAdmin" aria-label="Close admin">×</button></div>
+      <div id="adminLogin" class="admin-login"><p class="admin-hint">Enter your local admin PIN to manage this browser's website preview.</p><label for="adminPin">ADMIN PIN</label><input id="adminPin" type="password" inputmode="numeric" maxlength="12" placeholder="Enter PIN"><p class="admin-error" id="adminError"></p><button class="btn btn-primary full-btn" id="loginAdmin">Unlock Dashboard ↗</button><small>Default PIN: <b>2468</b>. Change it in js/app.js before publishing.</small></div>
+      <div id="adminDashboard" class="admin-dashboard hidden">
+        <div class="admin-tabs"><button class="admin-tab active" data-tab="profile">PROFILE</button><button class="admin-tab" data-tab="projects">PROJECTS</button><button class="admin-tab" data-tab="skills">SKILLS</button><button class="admin-tab" data-tab="settings">SETTINGS</button></div>
+        <div class="admin-content" id="adminContent"></div>
+        <div class="admin-actions"><button class="btn btn-ghost" id="exportData">Export JSON</button><label class="btn btn-ghost import-label">Import JSON<input type="file" id="importData" accept="application/json" hidden></label><button class="btn btn-primary" id="saveAdmin">Save Changes</button></div>
+        <button class="logout-btn" id="logoutAdmin">Lock dashboard</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
