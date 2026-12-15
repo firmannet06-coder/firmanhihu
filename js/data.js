@@ -10,7 +10,7 @@ window.SITE_DEFAULTS = {
     location: "Indonesia",
     interest: "Technology & Creativity",
     focus: "Always Learning",
-    email: "hello@firmanhihu.my.id"
+    email: "firmanxdofficial@gmail.com"
   },
   skills: [
     {icon:"⌘",name:"HTML & CSS",description:"Exploring the foundations of web design.",level:55},
@@ -28,8 +28,8 @@ window.SITE_DEFAULTS = {
     {year:"NEXT",title:"Create More",description:"Keep experimenting, improving, and documenting the journey."}
   ],
   socials: [
-    {name:"Instagram",url:"https://instagram.com/"},
-    {name:"GitHub",url:"https://github.com/"},
-    {name:"Email",url:"mailto:hello@firmanhihu.my.id"}
+    {name:"Instagram",url:"https://www.instagram.com/bli_man05?cnvx=MWtqa3UxcDc2OXVxZg=="},
+    {name:"GitHub",url:"https://github.com/firmannet06"},
+    {name:"Email",url:"mailto:hello@firmanxdofficial@gmail.com"}
   ]
 };
