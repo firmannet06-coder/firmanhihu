@@ -5,7 +5,7 @@
   const STORAGE_KEY = "firmanhihu_local_content_v1";
   const THEME_KEY = "firmanhihu_theme";
   const LANG_KEY = "firmanhihu_language";
-  const ADMIN_PIN = "2468"; // CHANGE THIS before publishing. This is a local-only convenience lock, NOT secure authentication.
+  const ADMIN_PIN = "0909"; // CHANGE THIS before publishing. This is a local-only convenience lock, NOT secure authentication.
   const clone = obj => JSON.parse(JSON.stringify(obj));
   let data = loadData();
   let activeTab = "profile";
