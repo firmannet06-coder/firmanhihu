@@ -30,6 +30,6 @@ window.SITE_DEFAULTS = {
   socials: [
     {name:"Instagram",url:"https://www.instagram.com/bli_man05?cnvx=MWtqa3UxcDc2OXVxZg=="},
     {name:"GitHub",url:"https://github.com/firmannet06"},
-    {name:"Email",url:"mailto:hello@firmanxdofficial@gmail.com"}
+    {name:"Email",url:"mailto:firmanxdofficial@gmail.com"}
   ]
 };
